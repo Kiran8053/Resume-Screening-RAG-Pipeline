@@ -24,6 +24,10 @@ On the other hand, RAG Fusion is effective in addressing complex and ambiguous h
 > [!NOTE]
 > For more info, please refer to the paper: [Google Drive](https://drive.google.com/drive/folders/19pL-MNfPUVsxePHd8FDvddnoC3S_zNFN?usp=drive_link)
 
+## Dataset  
+Due to GitHub’s 100 MB file size limit, the dataset (175 MB) is stored externally.  
+[Download here](https://drive.google.com/drive/folders/14byXg4QVNTsfv40sheWJxEyJh50NtGdb?usp=drive_link)
+
 ## Demo
 
 The demo interface of the chatbot can be found here: [Streamlit](https://resume-screening-rag-gpt.streamlit.app)
